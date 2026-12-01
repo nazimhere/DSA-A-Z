@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0011-container-with-most-water](https://github.com/nazimhere/DSA-A-Z/tree/main/0011-container-with-most-water/) | Medium |
 | [0015-3sum](https://github.com/nazimhere/DSA-A-Z/tree/main/0015-3sum/) | Medium |
 | [0018-4sum](https://github.com/nazimhere/DSA-A-Z/tree/main/0018-4sum/) | Medium |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/nazimhere/DSA-A-Z/tree/main/0034-find-first-and-last-position-of-element-in-sorted-array/) | Medium |
@@ -66,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0011-container-with-most-water](https://github.com/nazimhere/DSA-A-Z/tree/main/0011-container-with-most-water/) | Medium |
 | [0055-jump-game](https://github.com/nazimhere/DSA-A-Z/tree/main/0055-jump-game/) | Medium |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/nazimhere/DSA-A-Z/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [1903-largest-odd-number-in-string](https://github.com/nazimhere/DSA-A-Z/tree/main/1903-largest-odd-number-in-string/) | Easy |
@@ -176,6 +178,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0011-container-with-most-water](https://github.com/nazimhere/DSA-A-Z/tree/main/0011-container-with-most-water/) | Medium |
 | [0015-3sum](https://github.com/nazimhere/DSA-A-Z/tree/main/0015-3sum/) | Medium |
 | [0018-4sum](https://github.com/nazimhere/DSA-A-Z/tree/main/0018-4sum/) | Medium |
 | [0075-sort-colors](https://github.com/nazimhere/DSA-A-Z/tree/main/0075-sort-colors/) | Medium |
