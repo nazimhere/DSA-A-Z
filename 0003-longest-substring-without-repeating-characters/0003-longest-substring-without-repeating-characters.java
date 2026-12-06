@@ -1,30 +1,28 @@
 class Solution {
     public int lengthOfLongestSubstring(String s) {
         int n = s.length();
+        int left = 0;
         int maxLength = 0;
 
-        for (int i = 0; i < n; i++) {
+        HashSet<Character> window = new HashSet<>();
 
-            // This array remembers whether a character is already used
-            boolean[] seen = new boolean[128];
+        for (int right = 0; right < n; right++) {
+            char current = s.charAt(right);
 
-            for (int j = i; j < n; j++) {
-                char current = s.charAt(j);
+            // If current character is already in the window,
+            // remove characters from the left until it is removed
+            while (window.contains(current)) {
+                window.remove(s.charAt(left));
+                left++;
+            }
 
-                // If current character already appeared, stop this substring
-                if (seen[current] == true) {
-                    break;
-                }
+            // Add the current character to the window
+            window.add(current);
 
-                // Mark it as seen
-                seen[current] = true;
-
-                // Current substring is from i to j
-                int length = j - i + 1;
-
-                if (length > maxLength) {
-                    maxLength = length;
-                }
+            // Update answer
+            int length = right - left + 1;
+            if (length > maxLength) {
+                maxLength = length;
             }
         }
 
