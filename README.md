@@ -53,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1528-shuffle-string](https://github.com/nazimhere/DSA-A-Z/tree/main/1528-shuffle-string/) | Easy |
 | [1572-matrix-diagonal-sum](https://github.com/nazimhere/DSA-A-Z/tree/main/1572-matrix-diagonal-sum/) | Easy |
 | [1672-richest-customer-wealth](https://github.com/nazimhere/DSA-A-Z/tree/main/1672-richest-customer-wealth/) | Easy |
+| [1773-count-items-matching-a-rule](https://github.com/nazimhere/DSA-A-Z/tree/main/1773-count-items-matching-a-rule/) | Easy |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/nazimhere/DSA-A-Z/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/nazimhere/DSA-A-Z/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 | [2965-find-missing-and-repeated-values](https://github.com/nazimhere/DSA-A-Z/tree/main/2965-find-missing-and-repeated-values/) | Easy |
@@ -236,6 +237,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1108-defanging-an-ip-address](https://github.com/nazimhere/DSA-A-Z/tree/main/1108-defanging-an-ip-address/) | Easy |
 | [1528-shuffle-string](https://github.com/nazimhere/DSA-A-Z/tree/main/1528-shuffle-string/) | Easy |
 | [1678-goal-parser-interpretation](https://github.com/nazimhere/DSA-A-Z/tree/main/1678-goal-parser-interpretation/) | Easy |
+| [1773-count-items-matching-a-rule](https://github.com/nazimhere/DSA-A-Z/tree/main/1773-count-items-matching-a-rule/) | Easy |
 | [1903-largest-odd-number-in-string](https://github.com/nazimhere/DSA-A-Z/tree/main/1903-largest-odd-number-in-string/) | Easy |
 ## Enumeration
 | Problem Name | Difficulty |
