@@ -152,6 +152,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0229-majority-element-ii](https://github.com/nazimhere/DSA-A-Z/tree/main/0229-majority-element-ii/) | Medium |
 | [0451-sort-characters-by-frequency](https://github.com/nazimhere/DSA-A-Z/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/nazimhere/DSA-A-Z/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
+| [1704-determine-if-string-halves-are-alike](https://github.com/nazimhere/DSA-A-Z/tree/main/1704-determine-if-string-halves-are-alike/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -240,6 +241,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1528-shuffle-string](https://github.com/nazimhere/DSA-A-Z/tree/main/1528-shuffle-string/) | Easy |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/nazimhere/DSA-A-Z/tree/main/1662-check-if-two-string-arrays-are-equivalent/) | Easy |
 | [1678-goal-parser-interpretation](https://github.com/nazimhere/DSA-A-Z/tree/main/1678-goal-parser-interpretation/) | Easy |
+| [1704-determine-if-string-halves-are-alike](https://github.com/nazimhere/DSA-A-Z/tree/main/1704-determine-if-string-halves-are-alike/) | Easy |
 | [1773-count-items-matching-a-rule](https://github.com/nazimhere/DSA-A-Z/tree/main/1773-count-items-matching-a-rule/) | Easy |
 | [1859-sorting-the-sentence](https://github.com/nazimhere/DSA-A-Z/tree/main/1859-sorting-the-sentence/) | Easy |
 | [1903-largest-odd-number-in-string](https://github.com/nazimhere/DSA-A-Z/tree/main/1903-largest-odd-number-in-string/) | Easy |
