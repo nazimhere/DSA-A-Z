@@ -2,8 +2,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 <!---LeetCode Topics Start-->
 # LeetCode Topics
 ## Array
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0011-container-with-most-water](https://github.com/nazimhere/DSA-A-Z/tree/main/0011-container-with-most-water/) | Medium |
 | [0014-longest-common-prefix](https://github.com/nazimhere/DSA-A-Z/tree/main/0014-longest-common-prefix/) | Easy |
 | [0015-3sum](https://github.com/nazimhere/DSA-A-Z/tree/main/0015-3sum/) | Medium |
@@ -60,8 +60,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2149-rearrange-array-elements-by-sign](https://github.com/nazimhere/DSA-A-Z/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 | [2965-find-missing-and-repeated-values](https://github.com/nazimhere/DSA-A-Z/tree/main/2965-find-missing-and-repeated-values/) | Easy |
 ## Binary Search
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/nazimhere/DSA-A-Z/tree/main/0034-find-first-and-last-position-of-element-in-sorted-array/) | Medium |
 | [0069-sqrtx](https://github.com/nazimhere/DSA-A-Z/tree/main/0069-sqrtx/) | Easy |
 | [0074-search-a-2d-matrix](https://github.com/nazimhere/DSA-A-Z/tree/main/0074-search-a-2d-matrix/) | Medium |
@@ -76,20 +76,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/nazimhere/DSA-A-Z/tree/main/1351-count-negative-numbers-in-a-sorted-matrix/) | Easy |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/nazimhere/DSA-A-Z/tree/master/1838-frequency-of-the-most-frequent-element) |
 ## Greedy
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0011-container-with-most-water](https://github.com/nazimhere/DSA-A-Z/tree/main/0011-container-with-most-water/) | Medium |
 | [0055-jump-game](https://github.com/nazimhere/DSA-A-Z/tree/main/0055-jump-game/) | Medium |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/nazimhere/DSA-A-Z/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [1903-largest-odd-number-in-string](https://github.com/nazimhere/DSA-A-Z/tree/main/1903-largest-odd-number-in-string/) | Easy |
 ## Sliding Window
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/nazimhere/DSA-A-Z/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/nazimhere/DSA-A-Z/tree/master/1838-frequency-of-the-most-frequent-element) |
 ## Sorting
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0015-3sum](https://github.com/nazimhere/DSA-A-Z/tree/main/0015-3sum/) | Medium |
 | [0018-4sum](https://github.com/nazimhere/DSA-A-Z/tree/main/0018-4sum/) | Medium |
 | [0056-merge-intervals](https://github.com/nazimhere/DSA-A-Z/tree/main/0056-merge-intervals/) | Medium |
@@ -107,15 +107,15 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1838-frequency-of-the-most-frequent-element](https://github.com/nazimhere/DSA-A-Z/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [1859-sorting-the-sentence](https://github.com/nazimhere/DSA-A-Z/tree/main/1859-sorting-the-sentence/) | Easy |
 ## Prefix Sum
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0238-product-of-array-except-self](https://github.com/nazimhere/DSA-A-Z/tree/main/0238-product-of-array-except-self/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/nazimhere/DSA-A-Z/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [1480-running-sum-of-1d-array](https://github.com/nazimhere/DSA-A-Z/tree/main/1480-running-sum-of-1d-array/) | Easy |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/nazimhere/DSA-A-Z/tree/master/1838-frequency-of-the-most-frequent-element) |
 ## Math
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0048-rotate-image](https://github.com/nazimhere/DSA-A-Z/tree/main/0048-rotate-image/) | Medium |
 | [0050-powx-n](https://github.com/nazimhere/DSA-A-Z/tree/main/0050-powx-n/) | Medium |
 | [0066-plus-one](https://github.com/nazimhere/DSA-A-Z/tree/main/0066-plus-one/) | Easy |
@@ -130,8 +130,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1903-largest-odd-number-in-string](https://github.com/nazimhere/DSA-A-Z/tree/main/1903-largest-odd-number-in-string/) | Easy |
 | [2965-find-missing-and-repeated-values](https://github.com/nazimhere/DSA-A-Z/tree/main/2965-find-missing-and-repeated-values/) | Easy |
 ## Hash Table
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/nazimhere/DSA-A-Z/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0073-set-matrix-zeroes](https://github.com/nazimhere/DSA-A-Z/tree/main/0073-set-matrix-zeroes/) | Medium |
 | [0169-majority-element](https://github.com/nazimhere/DSA-A-Z/tree/main/0169-majority-element/) | Easy |
@@ -147,26 +147,27 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/nazimhere/DSA-A-Z/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 | [2965-find-missing-and-repeated-values](https://github.com/nazimhere/DSA-A-Z/tree/main/2965-find-missing-and-repeated-values/) | Easy |
 ## Counting Sort
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0169-majority-element](https://github.com/nazimhere/DSA-A-Z/tree/main/0169-majority-element/) | Easy |
 | [0229-majority-element-ii](https://github.com/nazimhere/DSA-A-Z/tree/main/0229-majority-element-ii/) | Medium |
 | [0451-sort-characters-by-frequency](https://github.com/nazimhere/DSA-A-Z/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/nazimhere/DSA-A-Z/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 | [1704-determine-if-string-halves-are-alike](https://github.com/nazimhere/DSA-A-Z/tree/main/1704-determine-if-string-halves-are-alike/) | Easy |
 ## Simulation
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0054-spiral-matrix](https://github.com/nazimhere/DSA-A-Z/tree/main/0054-spiral-matrix/) | Medium |
 | [0059-spiral-matrix-ii](https://github.com/nazimhere/DSA-A-Z/tree/main/0059-spiral-matrix-ii/) | Medium |
+| [0657-robot-return-to-origin](https://github.com/nazimhere/DSA-A-Z/tree/main/0657-robot-return-to-origin/) | Easy |
 | [0832-flipping-an-image](https://github.com/nazimhere/DSA-A-Z/tree/main/0832-flipping-an-image/) | Easy |
 | [0867-transpose-matrix](https://github.com/nazimhere/DSA-A-Z/tree/main/0867-transpose-matrix/) | Easy |
 | [0885-spiral-matrix-iii](https://github.com/nazimhere/DSA-A-Z/tree/main/0885-spiral-matrix-iii/) | Medium |
 | [1389-create-target-array-in-the-given-order](https://github.com/nazimhere/DSA-A-Z/tree/master/1389-create-target-array-in-the-given-order) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/nazimhere/DSA-A-Z/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 ## Matrix
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0048-rotate-image](https://github.com/nazimhere/DSA-A-Z/tree/main/0048-rotate-image/) | Medium |
 | [0054-spiral-matrix](https://github.com/nazimhere/DSA-A-Z/tree/main/0054-spiral-matrix/) | Medium |
 | [0059-spiral-matrix-ii](https://github.com/nazimhere/DSA-A-Z/tree/main/0059-spiral-matrix-ii/) | Medium |
@@ -181,13 +182,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1672-richest-customer-wealth](https://github.com/nazimhere/DSA-A-Z/tree/main/1672-richest-customer-wealth/) | Easy |
 | [2965-find-missing-and-repeated-values](https://github.com/nazimhere/DSA-A-Z/tree/main/2965-find-missing-and-repeated-values/) | Easy |
 ## Divide and Conquer
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0053-maximum-subarray](https://github.com/nazimhere/DSA-A-Z/tree/main/0053-maximum-subarray/) | Medium |
 | [0169-majority-element](https://github.com/nazimhere/DSA-A-Z/tree/main/0169-majority-element/) | Easy |
 ## Dynamic Programming
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0053-maximum-subarray](https://github.com/nazimhere/DSA-A-Z/tree/main/0053-maximum-subarray/) | Medium |
 | [0055-jump-game](https://github.com/nazimhere/DSA-A-Z/tree/main/0055-jump-game/) | Medium |
 | [0118-pascals-triangle](https://github.com/nazimhere/DSA-A-Z/tree/main/0118-pascals-triangle/) | Easy |
@@ -195,8 +196,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0198-house-robber](https://github.com/nazimhere/DSA-A-Z/tree/main/0198-house-robber/) | Medium |
 | [0509-fibonacci-number](https://github.com/nazimhere/DSA-A-Z/tree/main/0509-fibonacci-number/) | Easy |
 ## Two Pointers
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0011-container-with-most-water](https://github.com/nazimhere/DSA-A-Z/tree/main/0011-container-with-most-water/) | Medium |
 | [0015-3sum](https://github.com/nazimhere/DSA-A-Z/tree/main/0015-3sum/) | Medium |
 | [0018-4sum](https://github.com/nazimhere/DSA-A-Z/tree/main/0018-4sum/) | Medium |
@@ -213,22 +214,22 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0832-flipping-an-image](https://github.com/nazimhere/DSA-A-Z/tree/main/0832-flipping-an-image/) | Easy |
 | [2149-rearrange-array-elements-by-sign](https://github.com/nazimhere/DSA-A-Z/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 ## Interactive
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0278-first-bad-version](https://github.com/nazimhere/DSA-A-Z/tree/main/0278-first-bad-version/) | Easy |
 | [0374-guess-number-higher-or-lower](https://github.com/nazimhere/DSA-A-Z/tree/main/0374-guess-number-higher-or-lower/) | Easy |
 ## Recursion
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0050-powx-n](https://github.com/nazimhere/DSA-A-Z/tree/main/0050-powx-n/) | Medium |
 | [0509-fibonacci-number](https://github.com/nazimhere/DSA-A-Z/tree/main/0509-fibonacci-number/) | Easy |
 ## Memoization
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0509-fibonacci-number](https://github.com/nazimhere/DSA-A-Z/tree/main/0509-fibonacci-number/) | Easy |
 ## String
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/nazimhere/DSA-A-Z/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0014-longest-common-prefix](https://github.com/nazimhere/DSA-A-Z/tree/main/0014-longest-common-prefix/) | Easy |
 | [0125-valid-palindrome](https://github.com/nazimhere/DSA-A-Z/tree/main/0125-valid-palindrome/) | Easy |
@@ -237,6 +238,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/nazimhere/DSA-A-Z/tree/main/0242-valid-anagram/) | Easy |
 | [0344-reverse-string](https://github.com/nazimhere/DSA-A-Z/tree/main/0344-reverse-string/) | Easy |
 | [0451-sort-characters-by-frequency](https://github.com/nazimhere/DSA-A-Z/tree/main/0451-sort-characters-by-frequency/) | Medium |
+| [0657-robot-return-to-origin](https://github.com/nazimhere/DSA-A-Z/tree/main/0657-robot-return-to-origin/) | Easy |
 | [0796-rotate-string](https://github.com/nazimhere/DSA-A-Z/tree/main/0796-rotate-string/) | Easy |
 | [1108-defanging-an-ip-address](https://github.com/nazimhere/DSA-A-Z/tree/main/1108-defanging-an-ip-address/) | Easy |
 | [1528-shuffle-string](https://github.com/nazimhere/DSA-A-Z/tree/main/1528-shuffle-string/) | Easy |
@@ -248,45 +250,45 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1903-largest-odd-number-in-string](https://github.com/nazimhere/DSA-A-Z/tree/main/1903-largest-odd-number-in-string/) | Easy |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/nazimhere/DSA-A-Z/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 ## Enumeration
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0204-count-primes](https://github.com/nazimhere/DSA-A-Z/tree/main/0204-count-primes/) | Medium |
 ## Number Theory
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0204-count-primes](https://github.com/nazimhere/DSA-A-Z/tree/main/0204-count-primes/) | Medium |
 ## Heap (Priority Queue)
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0451-sort-characters-by-frequency](https://github.com/nazimhere/DSA-A-Z/tree/main/0451-sort-characters-by-frequency/) | Medium |
 ## Bucket Sort
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0451-sort-characters-by-frequency](https://github.com/nazimhere/DSA-A-Z/tree/main/0451-sort-characters-by-frequency/) | Medium |
 ## String Matching
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0796-rotate-string](https://github.com/nazimhere/DSA-A-Z/tree/main/0796-rotate-string/) | Easy |
 ## Bit Manipulation
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0136-single-number](https://github.com/nazimhere/DSA-A-Z/tree/main/0136-single-number/) | Easy |
 | [0832-flipping-an-image](https://github.com/nazimhere/DSA-A-Z/tree/main/0832-flipping-an-image/) | Easy |
 ## Boyer–Moore Majority Vote Algorithm
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0169-majority-element](https://github.com/nazimhere/DSA-A-Z/tree/main/0169-majority-element/) | Easy |
 | [0229-majority-element-ii](https://github.com/nazimhere/DSA-A-Z/tree/main/0229-majority-element-ii/) | Medium |
 ## Quicksort
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0056-merge-intervals](https://github.com/nazimhere/DSA-A-Z/tree/main/0056-merge-intervals/) | Medium |
 ## Trie
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0014-longest-common-prefix](https://github.com/nazimhere/DSA-A-Z/tree/main/0014-longest-common-prefix/) | Easy |
 ## Bubble Sort
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [1859-sorting-the-sentence](https://github.com/nazimhere/DSA-A-Z/tree/main/1859-sorting-the-sentence/) | Easy |
 <!---LeetCode Topics End-->
